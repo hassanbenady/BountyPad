@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Encodage, décodage et empreintes, calculés localement sur le téléphone."
+            android:textColor="?attr/colorOnSurfaceVariant" />
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppDropdown"
+            android:hint="Opération">
+            <AutoCompleteTextView android:id="@+id/ddOp" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppField"
+            android:hint="Texte d'entrée">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etInput"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minLines="3" android:gravity="top"
+                android:inputType="textMultiLine|textNoSuggestions" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView style="@style/SectionTitle" android:text="Résultat" />
+        <com.google.android.material.card.MaterialCardView style="@style/AppCard"
+            android:layout_marginTop="8dp">
+            <TextView android:id="@+id/tvOutput" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:minHeight="72dp" android:padding="16dp"
+                android:fontFamily="monospace" android:textIsSelectable="true" />
+        </com.google.android.material.card.MaterialCardView>
+        <Button android:id="@+id/btnCopyOut" style="@style/AppButton" android:text="Copier le résultat" />
+        <Button android:id="@+id/btnSwap" style="@style/AppButtonTonal"
+            android:text="Utiliser le résultat comme entrée" />
+    </LinearLayout>
+</ScrollView>

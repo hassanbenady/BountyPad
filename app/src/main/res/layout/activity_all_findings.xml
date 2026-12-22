@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp"
+    android:paddingTop="8dp">
+    <com.google.android.material.textfield.TextInputLayout style="@style/AppField"
+        android:layout_marginTop="4dp" android:hint="Rechercher (titre, actif, type, programme)">
+        <com.google.android.material.textfield.TextInputEditText android:id="@+id/etSearch"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="text" android:maxLines="1" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppDropdown"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="6dp"
+            android:hint="Statut">
+            <AutoCompleteTextView android:id="@+id/ddStatusFilter" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppDropdown"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="6dp"
+            android:hint="Tri">
+            <AutoCompleteTextView android:id="@+id/ddSort" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+    </LinearLayout>
+    <TextView android:id="@+id/tvCount" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="8dp"
+        android:textColor="?attr/colorOnSurfaceVariant" />
+    <TextView android:id="@+id/tvEmptyAll" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="32dp" android:gravity="center"
+        android:textColor="?attr/colorOnSurfaceVariant" />
+    <ListView android:id="@+id/lvAll" android:layout_width="match_parent"
+        android:layout_height="match_parent" android:layout_marginTop="8dp"
+        android:divider="@null" android:dividerHeight="0dp" />
+</LinearLayout>

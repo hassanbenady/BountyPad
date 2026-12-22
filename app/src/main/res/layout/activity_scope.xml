@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <TextView style="@style/SectionTitle" android:layout_marginTop="0dp" android:text="Ajouter un élément" />
+        <com.google.android.material.card.MaterialCardView style="@style/AppCard"
+            android:layout_marginTop="8dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilPattern"
+                    style="@style/AppField" android:layout_marginTop="0dp"
+                    android:hint="exemple.com ou *.exemple.com">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/etPattern"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="textUri" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout style="@style/AppDropdown"
+                    android:hint="Type">
+                    <AutoCompleteTextView android:id="@+id/ddScopeType" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:inputType="none" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swInScope"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp" android:checked="true"
+                    android:text="Autorisé (dans le périmètre)" />
+                <Button android:id="@+id/btnAddScope" style="@style/AppButton" android:text="Ajouter" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView style="@style/SectionTitle" android:text="Tester un actif" />
+        <com.google.android.material.card.MaterialCardView style="@style/AppCard"
+            android:layout_marginTop="8dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <com.google.android.material.textfield.TextInputLayout style="@style/AppField"
+                    android:layout_marginTop="0dp" android:hint="Domaine ou URL à vérifier">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/etTestAsset"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="textUri" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <TextView android:id="@+id/tvTestResult" style="@style/Badge"
+                    android:layout_marginTop="12dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView style="@style/SectionTitle" android:text="Éléments du périmètre" />
+        <TextView android:id="@+id/tvEmptyScope" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="8dp"
+            android:textColor="?attr/colorOnSurfaceVariant" android:text="Aucun élément pour le moment." />
+        <LinearLayout android:id="@+id/llScope" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="8dp"
+            android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>

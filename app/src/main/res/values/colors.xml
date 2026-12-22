@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_primary">#00875A</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#C8F5E4</color>
+    <color name="md_on_primary_container">#00281B</color>
+    <color name="md_secondary">#5B3FD9</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_secondary_container">#E6DEFF</color>
+    <color name="md_on_secondary_container">#1B0B5C</color>
+    <color name="md_error">#BA1A1A</color>
+    <color name="md_on_error">#FFFFFF</color>
+    <color name="md_surface">#F4F7F6</color>
+    <color name="md_on_surface">#10161A</color>
+    <color name="md_surface_variant">#E3EAE7</color>
+    <color name="md_on_surface_variant">#46524D</color>
+    <color name="md_outline">#C5CFCB</color>
+    <!-- Couleurs fixes pour les niveaux de gravite et les statuts -->
+    <color name="sev_none">#757575</color>
+    <color name="sev_low">#2E7D32</color>
+    <color name="sev_medium">#F9A825</color>
+    <color name="sev_high">#EF6C00</color>
+    <color name="sev_critical">#C62828</color>
+    <color name="scope_in">#2E7D32</color>
+    <color name="scope_out">#C62828</color>
+    <color name="scope_unknown">#757575</color>
+    <color name="md_card">#FFFFFF</color>
+    <color name="ic_bg">#0A0B10</color>
+</resources>

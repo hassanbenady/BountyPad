@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <TextView style="@style/SectionTitle" android:layout_marginTop="0dp" android:text="Sécurité" />
+        <com.google.android.material.card.MaterialCardView style="@style/AppCard"
+            android:layout_marginTop="8dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swSecure"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Bloquer les captures d'écran" />
+                <com.google.android.material.textfield.TextInputLayout style="@style/AppDropdown"
+                    android:hint="Verrouillage automatique">
+                    <AutoCompleteTextView android:id="@+id/ddAutoLock" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:inputType="none" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <Button android:id="@+id/btnChangePin" style="@style/AppButtonTonal"
+                    android:text="Changer le code PIN" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView style="@style/SectionTitle" android:text="Apparence" />
+        <com.google.android.material.card.MaterialCardView style="@style/AppCard"
+            android:layout_marginTop="8dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <com.google.android.material.textfield.TextInputLayout style="@style/AppDropdown"
+                    android:layout_marginTop="0dp" android:hint="Thème">
+                    <AutoCompleteTextView android:id="@+id/ddTheme" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:inputType="none" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView style="@style/SectionTitle" android:text="Données" />
+        <com.google.android.material.card.MaterialCardView style="@style/AppCard"
+            android:layout_marginTop="8dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Toutes les données restent sur cet appareil, dans le stockage privé de l'application. Aucune connexion réseau n'est utilisée."
+                    android:textColor="?attr/colorOnSurfaceVariant" />
+                <Button android:id="@+id/btnClearAll" style="@style/AppButtonDanger"
+                    android:text="Effacer toutes les données" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView android:id="@+id/tvAbout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="24dp"
+            android:gravity="center" android:textColor="?attr/colorOnSurfaceVariant" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <TextView style="@style/SectionTitle" android:layout_marginTop="0dp" android:text="Informations" />
+        <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilTitle"
+            style="@style/AppField" android:hint="Titre *">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etTitle"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="textCapSentences" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppField"
+            android:hint="Actif concerné (domaine ou URL)">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etAsset"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="textUri" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView android:id="@+id/tvScopeBadge" style="@style/Badge" android:layout_marginTop="8dp" />
+
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppDropdown"
+            android:hint="Type de vulnérabilité">
+            <AutoCompleteTextView android:id="@+id/ddType" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView style="@style/SectionTitle" android:text="Description" />
+        <Button android:id="@+id/btnTemplate" style="@style/AppButtonTonal"
+            android:text="Insérer le modèle de rapport" />
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppField"
+            android:hint="Étapes de reproduction (1. 2. 3.)">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etSteps"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minLines="5" android:gravity="top" android:inputType="textMultiLine" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppField"
+            android:hint="Impact">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etImpact"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minLines="3" android:gravity="top"
+                android:inputType="textMultiLine|textCapSentences" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView style="@style/SectionTitle" android:text="Gravité" />
+        <com.google.android.material.card.MaterialCardView style="@style/AppCard"
+            android:layout_marginTop="8dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:id="@+id/tvCvss" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+                <Button android:id="@+id/btnCvss" style="@style/AppButtonTonal"
+                    android:text="Calculer le CVSS" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppDropdown"
+            android:hint="Gravité">
+            <AutoCompleteTextView android:id="@+id/ddSeverity" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView style="@style/SectionTitle" android:text="Suivi" />
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppDropdown"
+            android:hint="Statut">
+            <AutoCompleteTextView android:id="@+id/ddStatus" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppField"
+            android:hint="Récompense obtenue ($)">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etBounty"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="number" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView style="@style/SectionTitle" android:text="Qualité du rapport" />
+        <com.google.android.material.card.MaterialCardView style="@style/AppCard"
+            android:layout_marginTop="8dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:id="@+id/tvQuality" android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="?attr/textAppearanceTitleMedium" />
+                <ProgressBar android:id="@+id/pbQuality" style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:max="100" />
+                <TextView android:id="@+id/tvIssues" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                    android:textColor="?attr/colorOnSurfaceVariant" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <Button android:id="@+id/btnSave" style="@style/AppButton" android:text="Enregistrer" />
+        <Button android:id="@+id/btnShare" style="@style/AppButtonTonal" android:text="Partager le rapport (texte)" />
+        <Button android:id="@+id/btnCopy" style="@style/AppButtonTonal" android:text="Copier le rapport" />
+        <Button android:id="@+id/btnDuplicate" style="@style/AppButtonOutlined" android:text="Dupliquer (nouveau brouillon)" />
+        <Button android:id="@+id/btnDelete" style="@style/AppButtonDanger" android:text="Supprimer" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center_horizontal" android:padding="32dp">
+
+    <Space android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.1" />
+
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@+id/ivGlow" android:layout_width="260dp" android:layout_height="260dp"
+            android:layout_gravity="center" android:src="@drawable/glow" android:importantForAccessibility="no" />
+        <ImageView android:id="@+id/ivLogo" android:layout_width="132dp" android:layout_height="132dp"
+            android:layout_gravity="center" android:src="@drawable/ic_logo" android:contentDescription="BountyPad" />
+    </FrameLayout>
+
+    <TextView android:id="@+id/tvName" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="-20dp" android:text="BOUNTYPAD" android:textColor="#FFFFFF"
+        android:textSize="30sp" android:textStyle="bold" android:letterSpacing="0.18" />
+    <TextView android:id="@+id/tvTag" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:text="Chassez. Documentez. Soyez payé."
+        android:textColor="#00E5A0" android:textSize="14sp" android:letterSpacing="0.08" />
+
+    <Space android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+
+    <TextView android:id="@+id/tvStatus" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textColor="#9AA3B2" android:textSize="13sp" android:fontFamily="monospace" />
+    <ProgressBar android:id="@+id/pbSplash" style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="220dp" android:layout_height="5dp" android:layout_marginTop="14dp"
+        android:layout_marginBottom="36dp" android:max="100"
+        android:progressDrawable="@drawable/progress_neon" />
+</LinearLayout>

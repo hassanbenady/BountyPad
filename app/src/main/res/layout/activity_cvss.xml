@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <com.google.android.material.card.MaterialCardView style="@style/AppCard">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:id="@+id/tvScore" android:layout_width="0dp"
+                        android:layout_height="wrap_content" android:layout_weight="1"
+                        android:textAppearance="?attr/textAppearanceDisplaySmall"
+                        android:textColor="?attr/colorPrimary" />
+                    <TextView android:id="@+id/tvSeverity" style="@style/Badge" />
+                </LinearLayout>
+                <TextView android:id="@+id/tvVector" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                    android:textIsSelectable="true" android:textColor="?attr/colorOnSurfaceVariant" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView style="@style/SectionTitle" android:layout_marginTop="4dp" android:text="Exploitabilité" />
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppDropdown" android:hint="Vecteur d'attaque (AV)">
+            <AutoCompleteTextView android:id="@+id/ddAV" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppDropdown" android:hint="Complexité de l'attaque (AC)">
+            <AutoCompleteTextView android:id="@+id/ddAC" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppDropdown" android:hint="Privilèges requis (PR)">
+            <AutoCompleteTextView android:id="@+id/ddPR" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppDropdown" android:hint="Interaction de l'utilisateur (UI)">
+            <AutoCompleteTextView android:id="@+id/ddUI" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView style="@style/SectionTitle" android:text="Impact" />
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppDropdown" android:hint="Portée (S)">
+            <AutoCompleteTextView android:id="@+id/ddS" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppDropdown" android:hint="Confidentialité (C)">
+            <AutoCompleteTextView android:id="@+id/ddC" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppDropdown" android:hint="Intégrité (I)">
+            <AutoCompleteTextView android:id="@+id/ddI" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/AppDropdown" android:hint="Disponibilité (A)">
+            <AutoCompleteTextView android:id="@+id/ddA" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <Button android:id="@+id/btnApply" style="@style/AppButton" android:text="Utiliser ce score" />
+    </LinearLayout>
+</ScrollView>

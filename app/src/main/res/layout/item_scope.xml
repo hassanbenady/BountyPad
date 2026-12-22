@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/AppCard" android:layout_marginBottom="8dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:padding="12dp">
+        <TextView android:id="@+id/tvTag" style="@style/Badge" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginStart="12dp" android:orientation="vertical">
+            <TextView android:id="@+id/tvPattern" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textStyle="bold" />
+            <TextView android:id="@+id/tvType" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textColor="?attr/colorOnSurfaceVariant" />
+        </LinearLayout>
+        <ImageButton android:id="@+id/btnDeleteScope" android:layout_width="48dp"
+            android:layout_height="48dp" android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_delete" android:contentDescription="Supprimer" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
